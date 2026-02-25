@@ -1,7 +1,7 @@
 """
 Django settings for InClass project.
 
-This is a change Part 3
+This is a new change 
 
 Based on by 'django-admin startproject' using Django 2.1.2.
 

@@ -1,7 +1,7 @@
 """
 Django settings for InClass project.
 
-This is a change 2
+This is a change Part 3
 
 Based on by 'django-admin startproject' using Django 2.1.2.
 
@@ -39,6 +39,7 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
+    "MyApp1",
 ]
 
 # Middleware framework
